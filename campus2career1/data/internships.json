@@ -1,0 +1,62 @@
+[
+  {
+    "id": "64a5ca96-4a73-48e5-9a86-5fa9f17bbe0b",
+    "title": "software",
+    "department": "Marketing",
+    "location": "asqq",
+    "duration": "3 months",
+    "stipend": "2000",
+    "type": "Full-time",
+    "description": "full stack developer",
+    "requirements": "full stack",
+    "postedDate": "2025-09-23",
+    "status": "active",
+    "applicationsCount": 2,
+    "createdBy": "68d2a481d8c64ab062dadf2a"
+  },
+  {
+    "id": "f80d4093-00e3-494e-9c9d-3d04ad9d273d",
+    "title": "software dev",
+    "department": "Marketing",
+    "location": "delhi",
+    "duration": "3 months",
+    "stipend": "20000",
+    "type": "Remote",
+    "description": "...",
+    "requirements": "...",
+    "postedDate": "2025-09-24",
+    "status": "active",
+    "applicationsCount": 0,
+    "createdBy": "68d2f394ed695c490aab6425"
+  },
+  {
+    "id": "42dcb6cf-43c1-43c4-a464-205b9de3d737",
+    "title": "software development intern ",
+    "department": "Human Resources",
+    "location": "delhi",
+    "duration": "3 months",
+    "stipend": "10000",
+    "type": "Part-time",
+    "description": "you will learn about the work culture and will gain experience",
+    "requirements": "web dev",
+    "postedDate": "2025-09-26",
+    "status": "active",
+    "applicationsCount": 0,
+    "createdBy": "68d5470cbe0dfffecf6cdbbd"
+  },
+  {
+    "id": "2056a2d3-14c3-48fc-b50e-b1bc2467be95",
+    "title": "backend developer",
+    "department": "Technology",
+    "location": "delhi",
+    "duration": "6 months",
+    "stipend": "30000",
+    "type": "Full-time",
+    "description": "backend",
+    "requirements": "node js fullstack",
+    "postedDate": "2025-09-26",
+    "status": "active",
+    "applicationsCount": 0,
+    "createdBy": "68d5470cbe0dfffecf6cdbbd"
+  }
+]

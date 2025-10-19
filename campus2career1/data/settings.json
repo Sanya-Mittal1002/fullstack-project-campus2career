@@ -1,0 +1,38 @@
+{
+  "company": {
+    "name": "",
+    "logo": "",
+    "website": "",
+    "description": "",
+    "address": "",
+    "phone": "",
+    "email": ""
+  },
+  "notifications": {
+    "emailNotifications": false,
+    "slackIntegration": false,
+    "weeklyReports": false,
+    "instantAlerts": false
+  },
+  "internshipDefaults": {
+    "defaultDuration": "3 months",
+    "autoClose": false,
+    "autoCloseAfterDays": 30,
+    "requireCoverLetter": false,
+    "allowRemote": false
+  },
+  "preferences": {
+    "theme": "light",
+    "language": "en",
+    "timezone": "America/New_York",
+    "dateFormat": "MM/DD/YYYY"
+  },
+  "integrations": {
+    "googleWorkspace": false,
+    "microsoftOffice": false,
+    "slack": false,
+    "teams": false
+  },
+  "lastUpdated": "2025-10-19T08:14:30.377Z",
+  "resetBy": "68d2a481d8c64ab062dadf2a"
+}

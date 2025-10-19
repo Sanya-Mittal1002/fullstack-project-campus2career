@@ -1,0 +1,52 @@
+[
+  {
+    "id": "app-1",
+    "internshipId": "internship-1",
+    "studentId": "student-1",
+    "studentName": "John Doe",
+    "studentEmail": "john.doe@email.com",
+    "resume": "john_doe_resume.pdf",
+    "coverLetter": "Passionate about software development...",
+    "appliedDate": "2024-01-16",
+    "status": "rejected",
+    "reviewedBy": "68d5470cbe0dfffecf6cdbbd",
+    "reviewedAt": "2025-09-26T05:44:06.373Z"
+  },
+  {
+    "id": "app-2",
+    "internshipId": "internship-1",
+    "studentId": "student-2",
+    "studentName": "Jane Smith",
+    "studentEmail": "jane.smith@email.com",
+    "resume": "jane_smith_resume.pdf",
+    "coverLetter": "Experienced in full-stack development...",
+    "appliedDate": "2024-01-17",
+    "status": "pending",
+    "reviewedBy": "68d29caecda1d5caa228bef7",
+    "reviewedAt": "2025-09-30T10:38:20.412Z"
+  },
+  {
+    "id": "8204648f-63f8-4293-89e0-51ea9f242801",
+    "internshipId": "64a5ca96-4a73-48e5-9a86-5fa9f17bbe0b",
+    "studentId": "68d5863f1aa08340929e2e50",
+    "studentName": "shashwat",
+    "studentEmail": "shashwat@gmail.com",
+    "resume": "shashwat_gmail.com_resume.pdf",
+    "coverLetter": "hiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+    "appliedDate": "2025-09-25",
+    "status": "shortlisted",
+    "reviewedBy": "68d54825be0dfffecf6cdbc1",
+    "reviewedAt": "2025-09-25T18:26:04.288Z"
+  },
+  {
+    "id": "407a0df8-aec6-41f9-9dda-27b4ea14371e",
+    "internshipId": "64a5ca96-4a73-48e5-9a86-5fa9f17bbe0b",
+    "studentId": "68d2bd29be7d8b7808da89ba",
+    "studentName": "sejal",
+    "studentEmail": "sejal@gmail.com",
+    "resume": "sejal_gmail.com_resume.pdf",
+    "coverLetter": "hiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+    "appliedDate": "2025-09-26",
+    "status": "pending"
+  }
+]
